@@ -4,3 +4,4 @@ node_modules/
 # Resume sources: only resume.pdf is published
 *.docx
 Ashish_Verma_Solutions_Architect.pdf
+.idea/

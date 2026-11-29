@@ -11,7 +11,22 @@
  *   "Architecture", "Data/Streaming", "AI", "Automation"
  */
 
-window.SITE_DATA = {
+var SITE_DATA = {
+  // Used for search-engine structured data (JSON-LD).
+  profile: {
+    name: "Ashish Kumar Verma",
+    alternateNames: ["Ashish Verma"],
+    jobTitle: "Solutions Architect & Engineering Leader",
+    description: "Solutions Architect and engineering leader with 13+ years building enterprise Java systems: cloud migration and modernization on GCP and AWS, microservices, event-driven architecture with Kafka, and AI/LLM systems.",
+    url: "https://askverma.com/",
+    email: "contact@askverma.com",
+    image: "https://askverma.com/og-image.png",
+    sameAs: [
+      "https://www.linkedin.com/in/ashishverma786",
+      "https://github.com/kumarvashish"
+    ]
+  },
+
   experience: [
     {
       company: "Sabre Corporation",
@@ -245,3 +260,6 @@ window.SITE_DATA = {
     { degree: "B.Tech, Computer Science", school: "Amity University, Lucknow Campus" }
   ]
 };
+
+if (typeof window !== "undefined") window.SITE_DATA = SITE_DATA;
+if (typeof module !== "undefined") module.exports = SITE_DATA;
